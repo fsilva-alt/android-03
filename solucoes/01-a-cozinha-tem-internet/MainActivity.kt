@@ -18,6 +18,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.cozinha.ui.theme.ReceitasTheme
 
@@ -57,5 +58,13 @@ fun BoasVindas(cozinheiro: String, receita: Int, modifier: Modifier = Modifier) 
         // O prato não está no projeto: ele vem da internet.
         // Quem busca é o PratoDaInternet, que está pronto em Internet.kt.
         PratoDaInternet(numero = receita)
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun BoasVindasPreview() {
+    ReceitasTheme {
+        BoasVindas(cozinheiro = "Ana", receita = 5)
     }
 }

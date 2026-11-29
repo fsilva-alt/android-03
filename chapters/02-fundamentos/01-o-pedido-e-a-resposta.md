@@ -138,7 +138,7 @@ Um objeto pode ter listas, e uma lista pode ter objetos. `receitas.json` é uma 
 
 ## O desafio
 
-O projeto tem dois `TODO`, numerados, no fim de `MainActivity.kt`.
+O projeto tem dois `TODO`, numerados, em `MainActivity.kt`, logo depois da função `Resultado`.
 
 :::steps
 1. Rode o projeto e toque em **Pedir**. O Garçom traz a receita 1. O status aparece em cinza: "200 · Outro código".
@@ -168,6 +168,10 @@ O projeto tem dois `TODO`, numerados, no fim de `MainActivity.kt`.
 5. **Peça a lista.** No campo **Pedido**, troque o caminho por `receitas.json` e toque em **Pedir**. O conteúdo começa com `[`: é uma lista.
 6. **Peça o que não existe.** Troque por `receitas/99.json`. Vem "404 · Não encontrado", em vermelho. O conteúdo é uma página HTML, e não JSON.
 7. **Peça uma imagem.** Troque por `imagens/pudim.png`. O tipo passa a ser `image/png`: nem toda resposta é texto.
+:::
+
+:::tip Veja no Preview, sem rodar
+`MainActivity.kt` termina com dois Previews. O `ResultadoPreview` mostra duas respostas de exemplo, uma `200` e uma `404`. Com o editor em **Split**, dá para ver ali o texto e a cor mudarem depois de cada `TODO`, antes de rodar o app. O painel Preview não faz pedidos: essas duas respostas estão escritas no código.
 :::
 
 :::tip O mesmo pedido, no navegador

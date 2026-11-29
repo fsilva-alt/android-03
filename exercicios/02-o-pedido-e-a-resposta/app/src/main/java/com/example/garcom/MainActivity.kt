@@ -27,6 +27,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.garcom.ui.theme.ReceitasTheme
@@ -138,4 +139,40 @@ fun significadoDe(codigo: Int): Int {
 fun corDe(codigo: Int): Color {
     // TODO 2: Verde para os códigos de 200 a 299, Vermelho para os outros
     return Cinza
+}
+
+// A tela, no painel Preview do Android Studio. Ali o botão não faz pedidos.
+@Preview(showBackground = true)
+@Composable
+fun GarcomPreview() {
+    ReceitasTheme {
+        Garcom()
+    }
+}
+
+// O Resultado com duas respostas de exemplo: uma que deu certo e uma que não.
+@Preview(showBackground = true)
+@Composable
+fun ResultadoPreview() {
+    ReceitasTheme {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Resultado(
+                resposta = Resposta(
+                    codigo = 200,
+                    tipo = "application/json; charset=utf-8",
+                    corpo = """{ "id": 1, "nome": "Brigadeiro" }"""
+                )
+            )
+            Resultado(
+                resposta = Resposta(
+                    codigo = 404,
+                    tipo = "text/html; charset=utf-8",
+                    corpo = "<h1>404</h1>"
+                )
+            )
+        }
+    }
 }

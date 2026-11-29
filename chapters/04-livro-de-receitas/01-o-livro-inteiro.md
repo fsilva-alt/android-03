@@ -45,6 +45,7 @@ Um prato de cada vez já funciona. Agora o app pede a lista inteira, `receitas.j
 | `LivroViewModel.kt` | Pede as receitas ao ser criado e guarda o estado. |
 | `CartaoDaReceita.kt` | O cartão de uma receita. |
 | `MainActivity.kt` | A tela, com o `when` dos estados e o botão **Tentar de novo** no erro. |
+| `Exemplos.kt` | Três receitas de exemplo para o painel Preview, que não tem internet. |
 
 ## Uma lista no JSON, uma lista no Kotlin
 
@@ -144,7 +145,8 @@ O projeto tem dois `TODO`, numerados: um em `Api.kt` e um em `MainActivity.kt`.
    }
    ```
 
-5. Importe `LazyColumn`, `PaddingValues` e `items`. Rode e role a lista até o fim.
+5. Importe `LazyColumn`, `PaddingValues` e `items`. Com o editor em **Split**, o Preview já mostra a lista, com as três receitas de exemplo.
+6. Rode e role a lista até o fim: no app, são as doze do servidor.
 :::
 
 :::warning Qual items importar?

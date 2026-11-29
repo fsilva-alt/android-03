@@ -23,6 +23,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.pratododia.ui.theme.ReceitasTheme
 import io.ktor.client.HttpClient
@@ -106,5 +107,13 @@ fun CartaoDaReceita(receita: Receita?) {
             Text(text = stringResource(R.string.detalhes, receita.categoria, receita.minutos))
             Text(text = receita.porcoes)
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun PratoDoDiaPreview() {
+    ReceitasTheme {
+        PratoDoDia()
     }
 }

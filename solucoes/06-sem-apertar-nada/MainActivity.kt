@@ -24,6 +24,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.pratododia.ui.theme.ReceitasTheme
 import kotlinx.coroutines.launch
@@ -94,5 +95,16 @@ fun CartaoDaReceita(receita: Receita?) {
             Text(text = stringResource(R.string.detalhes, receita.categoria, receita.minutos))
             Text(text = receita.porcoes)
         }
+    }
+}
+
+// O painel Preview do Android Studio não tem internet: ele mostra o cartão com uma receita de exemplo.
+@Preview(showBackground = true)
+@Composable
+fun CartaoDaReceitaPreview() {
+    ReceitasTheme {
+        CartaoDaReceita(
+            receita = Receita(nome = "Brigadeiro", categoria = "Doce", minutos = 25, porcoes = "30 unidades")
+        )
     }
 }

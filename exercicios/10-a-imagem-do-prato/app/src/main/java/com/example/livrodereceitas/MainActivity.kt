@@ -23,6 +23,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.livrodereceitas.ui.theme.ReceitasTheme
@@ -91,5 +92,14 @@ fun Aviso(conteudo: @Composable () -> Unit) {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         conteudo()
+    }
+}
+
+// O painel Preview do Android Studio não tem internet: ele mostra a lista com receitas de exemplo.
+@Preview(showBackground = true)
+@Composable
+fun ListaDeReceitasPreview() {
+    ReceitasTheme {
+        ListaDeReceitas(receitas = receitasDeExemplo)
     }
 }

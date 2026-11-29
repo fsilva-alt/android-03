@@ -19,6 +19,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
@@ -44,9 +45,12 @@ const val API = "https://fsilva-alt.github.io/android-03/api"
 @Serializable
 data class Prato(val nome: String, val imagem: String)
 
-private val cliente = HttpClient(OkHttp) {
-    install(ContentNegotiation) {
-        json(Json { ignoreUnknownKeys = true })
+// "by lazy": o cliente só é criado na hora do primeiro pedido.
+private val cliente by lazy {
+    HttpClient(OkHttp) {
+        install(ContentNegotiation) {
+            json(Json { ignoreUnknownKeys = true })
+        }
     }
 }
 
@@ -62,6 +66,18 @@ private sealed interface Pedido {
 // Se não der certo, mostra um prato vazio e diz o que houve.
 @Composable
 fun PratoDaInternet(numero: Int, modifier: Modifier = Modifier) {
+    // O painel Preview do Android Studio não tem internet. Lá, no lugar do pedido, vai um aviso.
+    if (LocalInspectionMode.current) {
+        Column(modifier = modifier, horizontalAlignment = Alignment.CenterHorizontally) {
+            PratoVazio()
+            Legenda(
+                titulo = stringResource(R.string.preview_titulo),
+                texto = stringResource(R.string.preview_texto)
+            )
+        }
+        return
+    }
+
     var pedido by remember { mutableStateOf<Pedido>(Pedido.Esperando) }
 
     LaunchedEffect(numero) {

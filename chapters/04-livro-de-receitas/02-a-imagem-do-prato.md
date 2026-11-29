@@ -153,7 +153,8 @@ O projeto tem três `TODO`, numerados: um em `Receita.kt` e dois em `CartaoDaRec
    )
    ```
 
-6. Importe `painterResource` e rode. Com a internet rápida, quase não dá para ver o prato vazio. Para vê-lo, estrague o endereço de propósito:
+6. Importe `painterResource`. No painel Preview, os cartões passam a mostrar o prato vazio: o Preview não baixa imagens, e o `placeholder` fica no lugar.
+7. Rode o app. Com a internet rápida, quase não dá para ver o prato vazio. Para vê-lo, estrague o endereço de propósito:
 
    ```kotlin title="CartaoDaReceita.kt"
    model = receita.imagem + "x",

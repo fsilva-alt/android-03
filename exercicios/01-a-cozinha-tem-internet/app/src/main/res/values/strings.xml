@@ -9,4 +9,8 @@
     <string name="nao_existe_texto">O livro vai da 1 à 12.</string>
     <string name="sem_resposta_titulo">Sem resposta do servidor</string>
     <string name="sem_resposta_texto">Confira a internet do emulador e rode de novo.\n(%1$s)</string>
+
+    <!-- O que aparece no painel Preview do Android Studio, que não tem internet -->
+    <string name="preview_titulo">Aqui vem o prato</string>
+    <string name="preview_texto">O Preview não tem internet.\nRode o app para ver.</string>
 </resources>

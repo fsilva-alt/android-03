@@ -47,6 +47,10 @@ suspend fun buscarReceita(numero: Int): Receita {
 | `Receita.kt` | A `data class` do módulo 5. |
 | `MainActivity.kt` | A tela. É o arquivo deste módulo. |
 
+:::note Um Preview com receita de exemplo
+O painel Preview do Android Studio não tem internet. Por isso o Preview do fim de `MainActivity.kt` não mostra a tela inteira: ele mostra só o `CartaoDaReceita`, com uma receita escrita no código. É o jeito de ver, sem rodar o app, uma parte da tela que depende do servidor.
+:::
+
 ## Por que não chamar direto
 
 Escrever `receita = buscarReceita(…)` solto, no meio do composable, não funciona, por dois motivos:

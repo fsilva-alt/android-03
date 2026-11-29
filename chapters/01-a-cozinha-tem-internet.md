@@ -186,8 +186,12 @@ A partir do próximo módulo, o ponto que falta no projeto vem marcado com um co
 Os nomes que são do assunto (`receita`, `pedido`, `cliente`) estão em português, sem acento. O que vem do Kotlin, do Compose e das bibliotecas continua em inglês.
 :::
 
+:::note O painel Preview não tem internet
+Com o editor em **Split**, o Preview de `BoasVindas` mostra o seu nome e, no lugar do prato, um prato vazio com um aviso. O painel Preview do Android Studio não faz pedidos à internet: o prato de verdade só aparece no emulador ou no celular. Nos próximos módulos, os Previews mostram dados de exemplo.
+:::
+
 :::note Guarde o Internet.kt para o fim
-`Internet.kt` já usa o Ktor, o Kotlinx Serialization e o Coil, as três bibliotecas do curso. Hoje ele é só um arquivo que funciona. Depois do módulo 10, abra de novo: você vai reconhecer cada linha.
+`Internet.kt` já usa o Ktor, o Kotlinx Serialization e o Coil, as três bibliotecas do curso. Hoje ele é só um arquivo que funciona. Depois do módulo 10, abra de novo: você vai reconhecer quase tudo.
 :::
 
 ## Resultado
