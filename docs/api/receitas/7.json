@@ -1,0 +1,21 @@
+{
+  "id": 7,
+  "nome": "Beijinho",
+  "categoria": "Doce",
+  "minutos": 25,
+  "porcoes": "30 unidades",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/beijinho.png",
+  "dica": "O cravo é enfeite: avise quem for comer.",
+  "ingredientes": [
+    "1 lata de leite condensado",
+    "1 colher (sopa) de manteiga",
+    "100 g de coco ralado",
+    "Açúcar cristal e cravos-da-índia, para decorar"
+  ],
+  "preparo": [
+    "Leve ao fogo baixo o leite condensado, a manteiga e metade do coco.",
+    "Mexa sem parar até soltar do fundo da panela.",
+    "Deixe esfriar, enrole as bolinhas, passe no açúcar e no resto do coco e espete um cravo em cada uma."
+  ]
+}

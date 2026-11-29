@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Prato do Dia</string>
+    <string name="prato_do_dia">Prato do dia</string>
+    <string name="sortear">Sortear</string>
+
+    <!-- O cartão da receita -->
+    <string name="toque_em_sortear">Toque em Sortear.</string>
+    <string name="buscando">Buscando o prato do dia…</string>
+    <string name="detalhes">%1$s · %2$d min</string>
+</resources>

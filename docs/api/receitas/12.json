@@ -1,0 +1,19 @@
+{
+  "id": 12,
+  "nome": "Romeu e Julieta",
+  "categoria": "Doce",
+  "minutos": 5,
+  "porcoes": "4 porções",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/romeu-e-julieta.png",
+  "dica": "Com o queijo quente, passado na chapa, vira outra sobremesa.",
+  "ingredientes": [
+    "200 g de queijo minas",
+    "200 g de goiabada cascão"
+  ],
+  "preparo": [
+    "Corte o queijo e a goiabada em fatias da mesma espessura.",
+    "Ponha uma fatia de goiabada sobre cada fatia de queijo.",
+    "Sirva na hora."
+  ]
+}

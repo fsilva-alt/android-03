@@ -1,0 +1,21 @@
+{
+  "id": 6,
+  "nome": "Açaí na tigela",
+  "categoria": "Doce",
+  "minutos": 10,
+  "porcoes": "2 tigelas",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/acai.png",
+  "dica": null,
+  "ingredientes": [
+    "400 g de polpa de açaí congelada",
+    "1 banana",
+    "2 colheres (sopa) de xarope de guaraná",
+    "Granola e frutas, para servir"
+  ],
+  "preparo": [
+    "Bata no liquidificador a polpa, a banana e o xarope até ficar cremoso.",
+    "Sirva na tigela.",
+    "Cubra com granola e frutas."
+  ]
+}

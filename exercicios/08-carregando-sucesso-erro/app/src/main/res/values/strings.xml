@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Prato do Dia</string>
+    <string name="prato_do_dia">Prato do dia</string>
+    <string name="sortear">Sortear</string>
+
+    <!-- O cartão da receita -->
+    <string name="buscando">Buscando o prato do dia…</string>
+    <string name="detalhes">%1$s · %2$d min</string>
+
+    <!-- Quando o pedido falha -->
+    <string name="erro">Não deu para buscar o prato.\nConfira a internet e toque em Sortear.</string>
+</resources>

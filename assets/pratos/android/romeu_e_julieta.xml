@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M4,100 a96,96 0 1,0 192,0 a96,96 0 1,0 -192,0 Z"
+        android:fillColor="#DDEBC8" />
+    <path
+        android:pathData="M28,164 a72,7 0 1,0 144,0 a72,7 0 1,0 -144,0 Z"
+        android:fillAlpha="0.13"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M20,154 a80,12 0 1,0 160,0 a80,12 0 1,0 -160,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M51,104 h98 a7,7 0 0,1 7,7 v32 a7,7 0 0,1 -7,7 h-98 a7,7 0 0,1 -7,-7 v-32 a7,7 0 0,1 7,-7 Z"
+        android:fillColor="#EEE6CE" />
+    <path
+        android:pathData="M51,104 h98 a7,7 0 0,1 7,7 v20 a7,7 0 0,1 -7,7 h-98 a7,7 0 0,1 -7,-7 v-20 a7,7 0 0,1 7,-7 Z"
+        android:fillColor="#FFFDF4" />
+    <path
+        android:pathData="M61,120 a5,3.4 0 1,0 10,0 a5,3.4 0 1,0 -10,0 Z"
+        android:fillColor="#EEE6CE" />
+    <path
+        android:pathData="M124,114 a4,2.8 0 1,0 8,0 a4,2.8 0 1,0 -8,0 Z"
+        android:fillColor="#EEE6CE" />
+    <path
+        android:pathData="M96.6,128 a3.4,2.4 0 1,0 6.8,0 a3.4,2.4 0 1,0 -6.8,0 Z"
+        android:fillColor="#EEE6CE" />
+    <path
+        android:pathData="M141,128 a3,2 0 1,0 6,0 a3,2 0 1,0 -6,0 Z"
+        android:fillColor="#EEE6CE" />
+    <path
+        android:pathData="M59,66 h82 a7,7 0 0,1 7,7 v30 a7,7 0 0,1 -7,7 h-82 a7,7 0 0,1 -7,-7 v-30 a7,7 0 0,1 7,-7 Z"
+        android:fillColor="#8E1522" />
+    <path
+        android:pathData="M59,66 h82 a7,7 0 0,1 7,7 v18 a7,7 0 0,1 -7,7 h-82 a7,7 0 0,1 -7,-7 v-18 a7,7 0 0,1 7,-7 Z"
+        android:fillColor="#B3202E" />
+    <path
+        android:pathData="M62.5,70 h75 a4.5,4.5 0 0,1 4.5,4.5 v0 a4.5,4.5 0 0,1 -4.5,4.5 h-75 a4.5,4.5 0 0,1 -4.5,-4.5 v-0 a4.5,4.5 0 0,1 4.5,-4.5 Z"
+        android:fillColor="#CF3A45" />
+    <path
+        android:pathData="M67,74.5 a13,2.6 0 1,0 26,0 a13,2.6 0 1,0 -26,0 Z"
+        android:fillAlpha="0.35"
+        android:fillColor="#FFFFFF" />
+</vector>

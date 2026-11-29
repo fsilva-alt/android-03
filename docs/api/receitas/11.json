@@ -1,0 +1,22 @@
+{
+  "id": 11,
+  "nome": "Pastel",
+  "categoria": "Salgado",
+  "minutos": 40,
+  "porcoes": "10 unidades",
+  "vegetariana": false,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/pastel.png",
+  "dica": null,
+  "ingredientes": [
+    "500 g de massa de pastel",
+    "300 g de carne moída refogada",
+    "1 ovo cozido picado",
+    "Azeitonas picadas",
+    "Óleo, para fritar"
+  ],
+  "preparo": [
+    "Corte a massa em retângulos e ponha o recheio frio no meio.",
+    "Dobre e aperte as bordas com um garfo.",
+    "Frite em óleo quente até dourar dos dois lados."
+  ]
+}

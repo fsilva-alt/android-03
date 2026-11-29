@@ -1,0 +1,15 @@
+# Página gerada pelo coursekit e caches (gere de novo com ./build.sh)
+dist/
+.cache/
+.DS_Store
+
+# O que o Python cria ao rodar os scripts de ferramentas/
+__pycache__/
+
+# Arquivos que o Android Studio e o Gradle criam ao abrir um exercício
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.iml

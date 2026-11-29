@@ -1,0 +1,21 @@
+{
+  "id": 8,
+  "nome": "Quindim",
+  "categoria": "Doce",
+  "minutos": 60,
+  "porcoes": "12 unidades",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/quindim.png",
+  "dica": null,
+  "ingredientes": [
+    "10 gemas",
+    "1 xícara de açúcar",
+    "100 g de coco ralado",
+    "1 colher (sopa) de manteiga derretida"
+  ],
+  "preparo": [
+    "Misture as gemas peneiradas, o açúcar, o coco e a manteiga.",
+    "Distribua em forminhas untadas com manteiga e açúcar.",
+    "Asse em banho-maria a 180 °C por 40 minutos e desenforme morno."
+  ]
+}

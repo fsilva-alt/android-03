@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "nome": "Brigadeiro",
+  "categoria": "Doce",
+  "minutos": 25,
+  "porcoes": "30 unidades",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/brigadeiro.png",
+  "dica": "Unte as mãos com manteiga na hora de enrolar.",
+  "ingredientes": [
+    "1 lata de leite condensado",
+    "3 colheres (sopa) de chocolate em pó",
+    "1 colher (sopa) de manteiga",
+    "Chocolate granulado"
+  ],
+  "preparo": [
+    "Leve ao fogo baixo o leite condensado, o chocolate e a manteiga.",
+    "Mexa sem parar até soltar do fundo da panela.",
+    "Deixe esfriar, enrole as bolinhas e passe no granulado."
+  ]
+}

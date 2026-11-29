@@ -1,0 +1,38 @@
+# Consumindo APIs com Ktor e Coil: buscar, tratar e exibir dados de uma API REST em apps
+# com Jetpack Compose. Todas as opções estão documentadas em
+# coursekit/templates/starter/course.yml.
+
+title: Consumindo APIs com Ktor e Coil
+subtitle: Apps que buscam dados na internet. Um conceito por módulo, sempre com um desafio em um projeto que já vem pela metade.
+description: >
+  Continuação do curso de Android com Kotlin e Jetpack Compose. Em 10 módulos, as receitas
+  saem de dentro do app e passam a vir de um servidor: você faz o primeiro pedido com o
+  **Ktor**, transforma o JSON em objetos do Kotlin com o **Kotlinx Serialization**, mostra
+  na tela o carregamento, o sucesso e o erro e termina com uma lista de receitas, cada uma
+  com a sua imagem, baixada pelo **Coil**. Cada módulo explica um conceito, ou dois que
+  andam juntos, e termina com um desafio de poucas linhas em um projeto do Android Studio.
+authors:
+  - Felipe Araujo
+updated: auto             # data do capítulo editado mais recentemente
+language: pt-BR           # interface em português
+
+accent: "#0f7b4f"         # verde escuro (modo claro), o mesmo das Partes 1 e 2
+accent_dark: "#3ddc84"    # verde Android (modo escuro)
+logo: assets/logo.svg     # também usado como favicon
+
+numbering: course         # o número do capítulo é o número do módulo e da pasta em exercicios/
+transition: none
+highlight: true           # realce de sintaxe em tempo de build
+line_numbers: false
+
+# As partes são descobertas a partir das subpastas de chapters/ (cada uma com um _part.yml).
+
+styles:
+  - styles/custom.css       # o mesmo das Partes 1 e 2
+scripts:
+  - scripts/custom.js       # o mesmo das Partes 1 e 2
+
+slug: android-03          # chave do progresso salvo (o CI gera o curso em outra pasta)
+
+labels:
+  course_complete: "Você concluiu o curso. O Livro de Receitas do seu emulador agora vem da internet."

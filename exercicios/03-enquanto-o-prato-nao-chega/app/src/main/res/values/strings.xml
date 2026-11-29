@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Pedido</string>
+    <string name="faca_o_pedido">Faça o seu pedido</string>
+    <string name="preparando">Preparando…</string>
+    <string name="chegou">Chegou!</string>
+    <string name="pedir">Pedir</string>
+    <string name="comer_pao">Comer um pão de queijo</string>
+    <string name="paes_comidos">Pães de queijo: %1$d</string>
+</resources>

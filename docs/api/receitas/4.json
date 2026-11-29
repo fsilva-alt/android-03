@@ -1,0 +1,21 @@
+{
+  "id": 4,
+  "nome": "Pudim de leite",
+  "categoria": "Doce",
+  "minutos": 90,
+  "porcoes": "10 fatias",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/pudim.png",
+  "dica": "Desenforme só depois de bem gelado.",
+  "ingredientes": [
+    "1 xícara de açúcar, para a calda",
+    "1 lata de leite condensado",
+    "2 latas de leite (use a lata como medida)",
+    "3 ovos"
+  ],
+  "preparo": [
+    "Derreta o açúcar na fôrma até virar caramelo.",
+    "Bata no liquidificador o leite condensado, o leite e os ovos e despeje na fôrma.",
+    "Asse em banho-maria a 180 °C por 1 hora e desenforme gelado."
+  ]
+}

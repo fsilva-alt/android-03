@@ -1,0 +1,20 @@
+{
+  "id": 10,
+  "nome": "Tapioca",
+  "categoria": "Salgado",
+  "minutos": 15,
+  "porcoes": "2 unidades",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/tapioca.png",
+  "dica": "A frigideira não leva óleo.",
+  "ingredientes": [
+    "1 xícara de goma de tapioca hidratada",
+    "100 g de queijo coalho ralado",
+    "1 pitada de sal"
+  ],
+  "preparo": [
+    "Peneire metade da goma sobre a frigideira quente, cobrindo o fundo.",
+    "Quando a goma grudar e virar um disco, espalhe o queijo.",
+    "Dobre ao meio e sirva quente."
+  ]
+}

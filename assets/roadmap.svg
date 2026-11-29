@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="960" height="300" rx="18" fill="#161821"/>
+  <text x="480" y="44" text-anchor="middle" fill="#e8e9ef" font-size="20" font-weight="600">O caminho do curso: do primeiro pedido à lista com imagens</text>
+
+  <!-- 1 · Garçom -->
+  <g transform="translate(34 84)">
+    <rect width="190" height="150" rx="14" fill="#232633" stroke="#3a3f52"/>
+    <rect x="68" y="16" width="54" height="86" rx="6" fill="#fff8f5" stroke="#9aa1b4" stroke-width="2.5"/>
+    <rect x="75" y="25" width="40" height="9" rx="2" fill="none" stroke="#85736c" stroke-width="1.2"/>
+    <rect x="75" y="39" width="40" height="8" rx="4" fill="#9a4521"/>
+    <text x="75" y="61" fill="#2e8b45" font-size="9" font-weight="700">200</text>
+    <path d="M75 69h30M79 76h34M79 83h24M75 90h8" stroke="#53433d" stroke-width="2" stroke-linecap="round"/>
+    <text x="95" y="126" text-anchor="middle" fill="#e8e9ef" font-size="15" font-weight="600">Garçom</text>
+    <text x="95" y="143" text-anchor="middle" fill="#9aa1b4" font-size="11">API REST · status · JSON</text>
+  </g>
+  <path d="M231 159h28" stroke="#3ddc84" stroke-width="3" stroke-linecap="round"/>
+  <path d="M253 151l8 8-8 8" fill="none" stroke="#3ddc84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 2 · Pedido -->
+  <g transform="translate(268 84)">
+    <rect width="190" height="150" rx="14" fill="#232633" stroke="#3a3f52"/>
+    <rect x="68" y="16" width="54" height="86" rx="6" fill="#fff8f5" stroke="#9aa1b4" stroke-width="2.5"/>
+    <circle cx="95" cy="46" r="13" fill="none" stroke="#f0dfd8" stroke-width="4"/>
+    <path d="M95 33a13 13 0 0 1 13 13" fill="none" stroke="#9a4521" stroke-width="4" stroke-linecap="round"/>
+    <path d="M82 72h26" stroke="#53433d" stroke-width="2" stroke-linecap="round"/>
+    <rect x="81" y="82" width="28" height="9" rx="4.5" fill="#d8c2b9"/>
+    <text x="95" y="126" text-anchor="middle" fill="#e8e9ef" font-size="15" font-weight="600">Pedido</text>
+    <text x="95" y="143" text-anchor="middle" fill="#9aa1b4" font-size="11">corrotinas · suspend · launch</text>
+  </g>
+  <path d="M465 159h28" stroke="#3ddc84" stroke-width="3" stroke-linecap="round"/>
+  <path d="M487 151l8 8-8 8" fill="none" stroke="#3ddc84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 3 · Prato do Dia -->
+  <g transform="translate(502 84)">
+    <rect width="190" height="150" rx="14" fill="#232633" stroke="#3a3f52"/>
+    <rect x="68" y="16" width="54" height="86" rx="6" fill="#fff8f5" stroke="#9aa1b4" stroke-width="2.5"/>
+    <path d="M85 34h20" stroke="#9a4521" stroke-width="2" stroke-linecap="round"/>
+    <path d="M78 47h34" stroke="#231a16" stroke-width="4" stroke-linecap="round"/>
+    <path d="M84 58h22M87 65h16" stroke="#85736c" stroke-width="2" stroke-linecap="round"/>
+    <rect x="81" y="80" width="28" height="9" rx="4.5" fill="#9a4521"/>
+    <text x="95" y="126" text-anchor="middle" fill="#e8e9ef" font-size="15" font-weight="600">Prato do Dia</text>
+    <text x="95" y="143" text-anchor="middle" fill="#9aa1b4" font-size="11">Ktor · serialização · estados</text>
+  </g>
+  <path d="M699 159h28" stroke="#3ddc84" stroke-width="3" stroke-linecap="round"/>
+  <path d="M721 151l8 8-8 8" fill="none" stroke="#3ddc84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 4 · Livro de Receitas -->
+  <g transform="translate(736 84)">
+    <rect width="190" height="150" rx="14" fill="#232633" stroke="#3ddc84" stroke-width="2"/>
+    <rect x="68" y="16" width="54" height="86" rx="6" fill="#fff8f5" stroke="#9aa1b4" stroke-width="2.5"/>
+    <rect x="73" y="23" width="44" height="21" rx="4" fill="#f0dfd8"/>
+    <rect x="76" y="26" width="15" height="15" rx="3" fill="#f9d9c5"/>
+    <circle cx="83.5" cy="33.5" r="4" fill="#5a3220"/>
+    <path d="M95 31h17M95 37h11" stroke="#53433d" stroke-width="2" stroke-linecap="round"/>
+    <rect x="73" y="48" width="44" height="21" rx="4" fill="#f0dfd8"/>
+    <rect x="76" y="51" width="15" height="15" rx="3" fill="#d3ebd9"/>
+    <circle cx="83.5" cy="58.5" r="4" fill="#f1c562"/>
+    <path d="M95 56h15M95 62h12" stroke="#53433d" stroke-width="2" stroke-linecap="round"/>
+    <rect x="73" y="73" width="44" height="21" rx="4" fill="#f0dfd8"/>
+    <rect x="76" y="76" width="15" height="15" rx="3" fill="#f6dce8"/>
+    <path d="M79.5 88l2.5-8h3l2.5 8z" fill="#f3c263"/>
+    <path d="M95 81h17M95 87h9" stroke="#53433d" stroke-width="2" stroke-linecap="round"/>
+    <text x="95" y="126" text-anchor="middle" fill="#e8e9ef" font-size="15" font-weight="600">Livro de Receitas</text>
+    <text x="95" y="143" text-anchor="middle" fill="#9aa1b4" font-size="11">LazyColumn · Coil</text>
+  </g>
+
+  <text x="480" y="272" text-anchor="middle" fill="#9aa1b4" font-size="13">10 módulos · conceito e desafio em cada um</text>
+</svg>

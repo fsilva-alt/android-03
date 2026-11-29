@@ -1,0 +1,23 @@
+{
+  "id": 5,
+  "nome": "Coxinha",
+  "categoria": "Salgado",
+  "minutos": 90,
+  "porcoes": "30 unidades",
+  "vegetariana": false,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/coxinha.png",
+  "dica": null,
+  "ingredientes": [
+    "500 g de peito de frango cozido e desfiado",
+    "2 xícaras do caldo do frango",
+    "2 xícaras de farinha de trigo",
+    "1 colher (sopa) de manteiga",
+    "1 ovo e farinha de rosca, para empanar",
+    "Óleo, para fritar"
+  ],
+  "preparo": [
+    "Ferva o caldo com a manteiga, junte a farinha de uma vez e mexa até soltar da panela.",
+    "Abra a massa na mão, recheie com o frango e modele a coxinha.",
+    "Passe no ovo e na farinha de rosca e frite em óleo quente."
+  ]
+}

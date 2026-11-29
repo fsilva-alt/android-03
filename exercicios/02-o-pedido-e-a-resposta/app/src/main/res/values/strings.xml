@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Garçom</string>
+    <string name="pedido">Pedido</string>
+    <string name="pedir">Pedir</string>
+    <string name="esperando">O garçom está esperando o seu pedido.</string>
+
+    <!-- O significado dos códigos de status -->
+    <string name="deu_certo">Deu certo</string>
+    <string name="nao_encontrado">Não encontrado</string>
+    <string name="outro_codigo">Outro código</string>
+    <string name="sem_resposta">Sem resposta</string>
+</resources>

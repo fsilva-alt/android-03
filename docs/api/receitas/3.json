@@ -1,0 +1,23 @@
+{
+  "id": 3,
+  "nome": "Bolo de cenoura",
+  "categoria": "Doce",
+  "minutos": 50,
+  "porcoes": "8 fatias",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/bolo-de-cenoura.png",
+  "dica": "A cobertura é a receita 1, tirada do fogo antes de dar o ponto.",
+  "ingredientes": [
+    "3 cenouras médias",
+    "3 ovos",
+    "1 xícara de óleo",
+    "2 xícaras de açúcar",
+    "2 xícaras de farinha de trigo",
+    "1 colher (sopa) de fermento em pó"
+  ],
+  "preparo": [
+    "Bata no liquidificador as cenouras, os ovos e o óleo.",
+    "Misture o açúcar, a farinha e, por último, o fermento.",
+    "Asse a 180 °C por 40 minutos."
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "nome": "Brigadeiro",
+    "categoria": "Doce",
+    "minutos": 25,
+    "porcoes": "30 unidades",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/brigadeiro.png"
+  },
+  {
+    "id": 2,
+    "nome": "Pão de queijo",
+    "categoria": "Salgado",
+    "minutos": 40,
+    "porcoes": "25 unidades",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/pao-de-queijo.png"
+  },
+  {
+    "id": 3,
+    "nome": "Bolo de cenoura",
+    "categoria": "Doce",
+    "minutos": 50,
+    "porcoes": "8 fatias",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/bolo-de-cenoura.png"
+  },
+  {
+    "id": 4,
+    "nome": "Pudim de leite",
+    "categoria": "Doce",
+    "minutos": 90,
+    "porcoes": "10 fatias",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/pudim.png"
+  },
+  {
+    "id": 5,
+    "nome": "Coxinha",
+    "categoria": "Salgado",
+    "minutos": 90,
+    "porcoes": "30 unidades",
+    "vegetariana": false,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/coxinha.png"
+  },
+  {
+    "id": 6,
+    "nome": "Açaí na tigela",
+    "categoria": "Doce",
+    "minutos": 10,
+    "porcoes": "2 tigelas",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/acai.png"
+  },
+  {
+    "id": 7,
+    "nome": "Beijinho",
+    "categoria": "Doce",
+    "minutos": 25,
+    "porcoes": "30 unidades",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/beijinho.png"
+  },
+  {
+    "id": 8,
+    "nome": "Quindim",
+    "categoria": "Doce",
+    "minutos": 60,
+    "porcoes": "12 unidades",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/quindim.png"
+  },
+  {
+    "id": 9,
+    "nome": "Bolo de fubá",
+    "categoria": "Doce",
+    "minutos": 50,
+    "porcoes": "10 fatias",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/bolo-de-fuba.png"
+  },
+  {
+    "id": 10,
+    "nome": "Tapioca",
+    "categoria": "Salgado",
+    "minutos": 15,
+    "porcoes": "2 unidades",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/tapioca.png"
+  },
+  {
+    "id": 11,
+    "nome": "Pastel",
+    "categoria": "Salgado",
+    "minutos": 40,
+    "porcoes": "10 unidades",
+    "vegetariana": false,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/pastel.png"
+  },
+  {
+    "id": 12,
+    "nome": "Romeu e Julieta",
+    "categoria": "Doce",
+    "minutos": 5,
+    "porcoes": "4 porções",
+    "vegetariana": true,
+    "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/romeu-e-julieta.png"
+  }
+]

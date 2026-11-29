@@ -1,0 +1,2 @@
+title: Prato do Dia
+description: "O app que sorteia uma receita do servidor: o primeiro pedido com o Ktor, o JSON virando objeto e a tela mostrando o carregamento, o sucesso e o erro."

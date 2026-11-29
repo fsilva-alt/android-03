@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Livro de Receitas</string>
+
+    <!-- O cartão da receita -->
+    <string name="detalhes">%1$s · %2$d min</string>
+
+    <!-- Quando o pedido falha -->
+    <string name="erro">Não deu para buscar as receitas.\nConfira a internet.</string>
+    <string name="tentar_de_novo">Tentar de novo</string>
+</resources>

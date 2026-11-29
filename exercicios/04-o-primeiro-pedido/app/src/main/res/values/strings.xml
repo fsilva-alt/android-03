@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Prato do Dia</string>
+    <string name="prato_do_dia">Prato do dia</string>
+    <string name="receita_n">Receita %1$d</string>
+    <string name="sortear">Sortear</string>
+    <string name="nada_ainda">A resposta do servidor vai aparecer aqui.</string>
+</resources>

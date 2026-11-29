@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "nome": "Pão de queijo",
+  "categoria": "Salgado",
+  "minutos": 40,
+  "porcoes": "25 unidades",
+  "vegetariana": true,
+  "imagem": "https://fsilva-alt.github.io/android-03/api/imagens/pao-de-queijo.png",
+  "dica": null,
+  "ingredientes": [
+    "500 g de polvilho azedo",
+    "1 xícara de leite",
+    "1/2 xícara de óleo",
+    "2 ovos",
+    "200 g de queijo meia cura ralado",
+    "1 colher (chá) de sal"
+  ],
+  "preparo": [
+    "Ferva o leite com o óleo e o sal e despeje sobre o polvilho.",
+    "Espere amornar e misture os ovos e o queijo.",
+    "Faça bolinhas e asse a 180 °C por 25 minutos."
+  ]
+}

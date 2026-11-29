@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API de receitas</title>
+<style>
+  :root { --tinta: #231a16; --suave: #53433d; --fundo: #fff8f5; --cartao: #fff; --borda: #d8c2b9; --cor: #9a4521; }
+  @media (prefers-color-scheme: dark) {
+    :root { --tinta: #f1dfd8; --suave: #d8c2b9; --fundo: #1a110e; --cartao: #271e1a; --borda: #53433d; --cor: #ffb597; }
+  }
+  body { margin: 0; padding: 2rem 1rem 3rem; background: var(--fundo); color: var(--tinta);
+         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { margin: 0 0 .25rem; font-size: 1.9rem; }
+  h2 { margin: 2rem 0 .5rem; font-size: 1.15rem; }
+  p { margin: .5rem 0; color: var(--suave); }
+  a { color: var(--cor); }
+  code { font: .92em ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  table { width: 100%; border-collapse: collapse; background: var(--cartao);
+          border: 1px solid var(--borda); border-radius: 12px; overflow: hidden; }
+  th, td { padding: .7rem .9rem; text-align: left; vertical-align: top; border-top: 1px solid var(--borda); }
+  tr:first-child th { border-top: 0; font-size: .85rem; color: var(--suave); font-weight: 600; }
+  td:first-child { white-space: nowrap; }
+  .verbo { display: inline-block; margin-right: .4rem; padding: 0 .45rem; border-radius: 6px;
+           background: var(--cor); color: var(--fundo); font: 600 .78rem/1.6 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>API de receitas</h1>
+  <p>A API do curso <strong>Consumindo APIs com Ktor e Coil</strong>. São 12 receitas brasileiras, entregues em JSON, e o desenho de cada prato.</p>
+  <p>Esta API só responde a <code>GET</code>: ela entrega dados e não aceita mudanças.</p>
+
+  <h2>O cardápio</h2>
+  <table>
+    <tr><th>Pedido</th><th>Resposta</th></tr>
+    <tr>
+      <td><span class="verbo">GET</span><a href="receitas.json"><code>receitas.json</code></a></td>
+      <td>A lista com o resumo das 12 receitas.</td>
+    </tr>
+    <tr>
+      <td><span class="verbo">GET</span><a href="receitas/1.json"><code>receitas/1.json</code></a></td>
+      <td>Uma receita completa, com ingredientes e preparo. Troque o <code>1</code> por um número de 1 a 12.</td>
+    </tr>
+    <tr>
+      <td><span class="verbo">GET</span><a href="imagens/brigadeiro.png"><code>imagens/brigadeiro.png</code></a></td>
+      <td>O desenho de um prato. O endereço de cada imagem vem no campo <code>imagem</code> da receita.</td>
+    </tr>
+    <tr>
+      <td><span class="verbo">GET</span><a href="receitas/99.json"><code>receitas/99.json</code></a></td>
+      <td>Uma receita que não existe: a resposta é <code>404</code>.</td>
+    </tr>
+  </table>
+
+  <h2>Os campos de uma receita</h2>
+  <table>
+    <tr><th>Campo</th><th>O que traz</th></tr>
+    <tr><td><code>id</code></td><td>O número da receita, de 1 a 12.</td></tr>
+    <tr><td><code>nome</code></td><td>O nome do prato.</td></tr>
+    <tr><td><code>categoria</code></td><td><code>"Doce"</code> ou <code>"Salgado"</code>.</td></tr>
+    <tr><td><code>minutos</code></td><td>O tempo de preparo.</td></tr>
+    <tr><td><code>porcoes</code></td><td>Quanto rende, como <code>"30 unidades"</code>.</td></tr>
+    <tr><td><code>vegetariana</code></td><td><code>true</code> ou <code>false</code>.</td></tr>
+    <tr><td><code>imagem</code></td><td>O endereço do desenho do prato.</td></tr>
+    <tr><td><code>dica</code></td><td>Uma dica, ou <code>null</code>. Só na receita completa.</td></tr>
+    <tr><td><code>ingredientes</code></td><td>Uma lista de textos. Só na receita completa.</td></tr>
+    <tr><td><code>preparo</code></td><td>Os passos, em uma lista de textos. Só na receita completa.</td></tr>
+  </table>
+</main>
+</body>
+</html>
